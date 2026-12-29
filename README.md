@@ -5,6 +5,13 @@ A personal, non-commercial fan project.
 
 **Unity 6 · C# · Unity Authentication and Cloud Save**
 
+In this demo, the computer plays both sides (Watch & Bet mode).
+
+
+https://github.com/user-attachments/assets/1c244caa-64d2-453a-ba10-364912a9a3fb
+
+
+
 ## What to look at
 
 | Area | File |
