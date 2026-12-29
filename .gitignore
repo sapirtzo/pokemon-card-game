@@ -1,0 +1,21 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.apk
+*.aab
+
+# Signing keys never belong in the repository
+Keystore/
+*.keystore
+
+# Editors
+.vs/
+.vscode/
+.idea/
