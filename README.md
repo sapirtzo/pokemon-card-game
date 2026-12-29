@@ -22,6 +22,20 @@ A personal, non-commercial fan project.
 - **That makes it testable.** Two computer players can play complete games from a console program, without the Unity editor.
 - **The interface is built in code.** `Scripts/Unity` holds the screens: board, deck builder, collection, packs and game modes.
 
+## Testing
+
+[`Tests/Simulation`](Tests/Simulation/Program.cs) plays full computer-vs-computer games through the engine. A game fails if
+it throws an exception, runs too long or ends without a result. Theme decks vary
+between runs, so each run also covers new decks.
+
+The last run played 150 games with no failures. It checks that the engine is stable, not that every card follows the
+official rules. To run it, you need .NET 8 and a card database file, which is not included here:
+
+```
+cd Tests/Simulation
+dotnet run -- path/to/CardDatabase.json 150
+```
+
 ## Known limits
 
 - Abilities, Stadiums and some unusual card texts are not automated. The game log tells the player to apply them by hand.
